@@ -1,0 +1,12 @@
+body { background: light-dark(var(--mantine-color-gray-0), var(--mantine-color-dark-8)); }
+th, td { white-space: nowrap; }
+.time { font-variant-numeric: tabular-nums; }
+/* The button at the end stays in view when the table scrolls sideways. */
+.live th:last-child, .live td:last-child { position: sticky; right: 0; background: var(--mantine-color-body); text-align: right; }
+/* Otherwise a table squeezes its labels down to one letter. */
+td .mantine-Badge-root { min-width: max-content; }
+/* Text that people wrote: wraps, and keeps very long words inside. */
+.long { overflow-wrap: anywhere; }
+td.long { min-width: 200px; white-space: normal; }
+/* The rest of the window, below its header. */
+.terminal { height: calc(100dvh - 90px); overflow: hidden; }

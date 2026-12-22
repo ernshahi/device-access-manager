@@ -1,0 +1,17 @@
+node_modules/
+
+# Secrets and data. Never put these in Git.
+demo-data/
+.env
+.env.*
+!.env.example
+/gateway.json
+/gateway_key
+/encryption_key
+/company_secret
+/*_password
+/recordings/
+*.dump
+*.pem
+*.key
+.DS_Store
